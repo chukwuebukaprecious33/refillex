@@ -1,0 +1,22 @@
+# The public repository accepts only the demo, its tests and reviewed images.
+/*
+!/.gitignore
+!/.gitattributes
+!/.editorconfig
+!/README.md
+!/demo/
+!/images/
+!/test/
+/demo/*
+!/demo/index.html
+!/demo/style.css
+!/demo/app.js
+!/demo/refill.js
+!/demo/cylinder.svg
+!/demo/flame.svg
+/images/*
+!/images/business-ring.png
+!/images/customer-incoming.png
+!/images/offer.png
+/test/*
+!/test/refill.test.cjs

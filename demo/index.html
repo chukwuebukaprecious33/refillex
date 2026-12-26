@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#1144ad" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'"
+    />
+    <title>Follow your cylinder | Refillex</title>
+    <link rel="icon" href="flame.svg" />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="refill.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <strong><img width="29" height="34" src="flame.svg" alt="" />Refillex</strong>
+      <span>Offline demo</span><button class="reset" id="reset">Start over</button>
+    </header>
+    <main>
+      <section class="hero" aria-label="Simulated cylinder">
+        <div>
+          <small>Port Harcourt, Nigeria</small>
+          <h1>Follow your cylinder</h1>
+          <p id="intro"></p>
+          <div class="reading"><b id="level"></b><span>gas remaining</span></div>
+          <progress id="gauge" max="100" aria-label="Simulated gas remaining"></progress>
+        </div>
+        <img src="cylinder.svg" alt="Refillex cylinder with a smart tracker" />
+      </section>
+      <div class="grid">
+        <section class="card" aria-labelledby="title">
+          <div class="row"><small id="role"></small><b id="timer" role="timer"></b></div>
+          <div aria-live="polite">
+            <h2 id="title"></h2>
+            <p id="detail"></p>
+          </div>
+          <div id="actions"></div>
+        </section>
+        <section class="card custody" aria-labelledby="where">
+          <small id="trip"></small>
+          <h2 id="where">Where is each cylinder?</h2>
+          <dl>
+            <div>
+              <dt>At home</dt>
+              <dd id="home"></dd>
+            </div>
+            <div>
+              <dt>With the driver</dt>
+              <dd id="driver"></dd>
+            </div>
+            <div>
+              <dt>At the station</dt>
+              <dd id="station"></dd>
+            </div>
+          </dl>
+          <p id="tracker"></p>
+        </section>
+      </div>
+      <footer>
+        All activity in this demo is simulated on your device. No personal information is
+        collected.
+      </footer>
+    </main>
+  </body>
+</html>
