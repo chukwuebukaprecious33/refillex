@@ -10,14 +10,6 @@ A household with a 12.5 kg cylinder might only need 3 kg today. Refillex lets th
 
 ## From a low reading to a refill
 
-<p align="center">
-  <img src="images/business-ring.png" width="31%" alt="A station receives a 30-second alert for a 12.5 kg cylinder">
-  <img src="images/customer-incoming.png" width="31%" alt="The customer has 45 seconds to answer or decline the private call">
-  <img src="images/offer.png" width="31%" alt="A driver reviews a delivery offer with cylinder capacity and the return trip">
-</p>
-
-*Refillex Business, Customer and Driver during a connected Version 2 test. The names, prices and orders shown are examples.*
-
 1. **A reading drops below 10%.** Eligible stations and vendors have 30 seconds to respond. They see the cylinder size. The customer's name, number and address stay private.
 2. **One partner gets the call.** The first successful response starts a private call. The customer has 45 seconds to answer or decline. Answering never places an order.
 3. **The customer chooses the quantity.** They can compare scheduled delivery, urgent dispatch and station pickup before confirming.
