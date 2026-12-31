@@ -1,12 +1,17 @@
-# The public repository accepts only the demo, its tests and reviewed images.
+# Only reviewed technical files and the offline demonstration belong here.
 /*
 !/.gitignore
 !/.gitattributes
 !/.editorconfig
 !/README.md
 !/demo/
-!/images/
 !/test/
+!/architecture/
+!/automation/
+!/iot/
+!/api-examples/
+!/research/
+!/docs/
 /demo/*
 !/demo/index.html
 !/demo/style.css
@@ -14,9 +19,18 @@
 !/demo/refill.js
 !/demo/cylinder.svg
 !/demo/flame.svg
-/images/*
-!/images/business-ring.png
-!/images/customer-incoming.png
-!/images/offer.png
 /test/*
 !/test/refill.test.cjs
+/architecture/*
+!/architecture/data-flow.md
+/automation/*
+!/automation/replay.js
+/iot/*
+!/iot/simulator.js
+/api-examples/*
+!/api-examples/exchange.json
+!/api-examples/session.schema.json
+/research/*
+!/research/outcomes.js
+/docs/*
+!/docs/engineering-decisions.md

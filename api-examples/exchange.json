@@ -1,0 +1,13 @@
+[
+  { "atMs": 0, "action": "reading", "remainingGrams": 1875 },
+  { "atMs": 5000, "action": "reading", "remainingGrams": 1125 },
+  { "atMs": 6000, "action": "reading", "remainingGrams": 1125 },
+  { "atMs": 9000, "action": "intercept" },
+  { "atMs": 9500, "action": "intercept" },
+  { "atMs": 17000, "action": "answer" },
+  { "atMs": 23000, "action": "request" },
+  { "atMs": 29000, "action": "order", "quantityGrams": 5000 },
+  { "atMs": 180000, "action": "dispatch" },
+  { "atMs": 960000, "action": "swap" },
+  { "atMs": 1750000, "action": "checkin" }
+]

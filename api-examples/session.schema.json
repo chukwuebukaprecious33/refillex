@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Refillex offline session",
+  "type": "array",
+  "minItems": 1,
+  "maxItems": 1000,
+  "items": {
+    "type": "object",
+    "required": ["atMs", "action"],
+    "additionalProperties": false,
+    "properties": {
+      "atMs": { "type": "integer", "minimum": 0, "maximum": 86400000 },
+      "action": {
+        "enum": ["reading", "intercept", "answer", "decline", "request", "order", "dispatch", "swap", "checkin", "tick"]
+      },
+      "remainingGrams": { "type": "integer", "minimum": 0, "maximum": 12500 },
+      "quantityGrams": { "type": "integer", "minimum": 1, "maximum": 12500 }
+    },
+    "allOf": [
+      {
+        "if": { "properties": { "action": { "const": "reading" } } },
+        "then": { "required": ["remainingGrams"] },
+        "else": { "not": { "required": ["remainingGrams"] } }
+      },
+      {
+        "if": { "properties": { "action": { "const": "order" } } },
+        "then": { "required": ["quantityGrams"] },
+        "else": { "not": { "required": ["quantityGrams"] } }
+      }
+    ]
+  }
+}
